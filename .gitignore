@@ -1,0 +1,5 @@
+node_modules/
+dist/
+tax-calculator.html
+.DS_Store
+*.local
